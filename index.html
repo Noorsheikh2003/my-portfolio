@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor Ali — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Background ambience -->
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow--1"></div>
+  <div class="bg-glow bg-glow--2"></div>
+
+  <!-- Custom cursor glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVBAR -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#home" class="nav__brand">
+        <span class="nav__brand-mark">NA</span>
+        <span class="nav__brand-text">Noor Ali</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <!-- <a href="#experience" class="nav__link">Experience</a> -->
+        <!-- <a href="#certificates" class="nav__link">Certificates</a> -->
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+      <a href="#contact" class="btn btn--sm btn--primary nav__cta">Let's Talk</a>
+      <button class="nav__burger" id="navBurger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Available for new opportunities</p>
+          <h1 class="hero__title">
+            Hi, I'm <span class="text-gradient">Noor Ali</span>
+          </h1>
+          <h2 class="hero__subtitle">Software Engineer &amp; Frontend Developer</h2>
+          <p class="hero__desc">
+            I design and build modern, scalable, and user-friendly Web &amp; Mobile Applications —
+            turning complex problems into clean, intuitive interfaces backed by solid engineering.
+          </p>
+          <div class="hero__actions">
+            <a href="assests/Resume_Noor.pdf" class="btn btn--primary" id="resumeBtn">
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <i class="fa-regular fa-paper-plane"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="5">0</span>
+              <span class="hero__stat-label">Projects Built</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="6 ">0</span>
+              <span class="hero__stat-label">Technologies</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="1">0</span>
+              <span class="hero__stat-label">Years Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal reveal--delay-1">
+          <div class="avatar-card glass">
+            <div class="avatar-card__ring">
+              <div class="avatar-card__photo">
+                <img src="assests/my_profile.jpeg" alt="Profile_Photo">
+              </div>
+            </div>
+            <div class="float-chip float-chip--1"><i class="fa-brands fa-react"></i></div>
+            <div class="float-chip float-chip--2"><i class="fa-brands fa-js"></i></div>
+            <div class="float-chip float-chip--3"><i class="fa-solid fa-bolt"></i></div>
+            <div class="float-chip float-chip--4"><i class="fa-brands fa-git-alt"></i></div>
+
+            <div class="code-window glass">
+              <div class="code-window__bar">
+                <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+                <span class="code-window__title">developer.js</span>
+              </div>
+              <pre class="code-window__body"><code><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-pl">=</span> {
+  <span class="tok-key">name</span>: <span class="tok-str">'Noor Ali'</span>,
+  <span class="tok-key">role</span>: <span class="tok-str">'Software Engineer'</span>,
+  <span class="tok-key">stack</span>: [<span class="tok-str">'HTML' 'CSS' 'JS'</span>, <span class="tok-str">'Flutter'</span>, <span class="tok-str">'Dart'</span>],
+  <span class="tok-key">focus</span>: <span class="typed-text" id="typedText"></span><span class="caret">|</span>
+};</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section__eyebrow reveal">About</p>
+        <h2 class="section__title reveal">Get to know me</h2>
+
+        <div class="about__grid">
+          <div class="about__summary glass reveal">
+            <h3 class="about__heading">Professional Summary</h3>
+            <p>
+              I'm a software engineer specializing in building modern, scalable, and user-friendly
+              applications across web and mobile. My work spans frontend engineering passionate about building
+              responsive web and cross-platform mobile applications. I develop user-friendly interfaces using HTML, CSS,
+              JavaScript (Basic), Flutter, and Dart, with a strong focus on clean design, maintainable code, and
+              delivering smooth user experiences.
+            </p>
+            <p>
+              I enjoy turning ambiguous problems into structured systems: from appartment management
+              system to local area services management system, I like products that solve genuine
+              operational pain points for real users.
+            </p>
+
+            <h3 class="about__heading">Career Objective</h3>
+            <p>
+              To grow as a versatile software engineer, contributing to impactful products while
+              continuously deepening my expertise in scalable frontend architecture and cross-platform mobile
+              development.
+            </p>
+          </div>
+
+          <div class="about__side">
+            <div class="info-card glass reveal reveal--delay-1">
+              <h4 class="info-card__title"><i class="fa-solid fa-graduation-cap"></i> Education</h4>
+              <p class="info-card__main">BS Software Engineering</p>
+              <p class="info-card__sub">SMIU, Karachi · 2022 - 2026</p>
+            </div>
+
+            <div class="info-card glass reveal reveal--delay-2">
+              <h4 class="info-card__title"><i class="fa-solid fa-id-card"></i> Personal Info</h4>
+              <ul class="info-list">
+                <li><span>Location</span><strong>Karachi, Pakistan</strong></li>
+                <li><span>Email</span><strong>n4noorshaikh@email.com</strong></li>
+                <li><span>Phone</span><strong>+92 340 2625434</strong></li>
+                <li><span>Status</span><strong>Open to work</strong></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <p class="section__eyebrow reveal">Skills</p>
+        <h2 class="section__title reveal">Tools I build with</h2>
+        <p class="section__lead reveal">A focused toolkit spanning frontend of Web & Mobile Apps.</p>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section__eyebrow reveal">Projects</p>
+        <h2 class="section__title reveal">Featured work</h2>
+        <p class="section__lead reveal">A selection of systems I've designed and built end to end.</p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============
+  <section class="section section--alt" id="experience">
+    <div class="container">
+      <p class="section__eyebrow reveal">Experience</p>
+      <h2 class="section__title reveal">Where I've worked &amp; built</h2>
+
+      <div class="timeline" id="timeline">
+        injected by JS -->
+    <!-- </div> -->
+    <!-- </div>
+  </section> -->
+
+    <!-- ============ CERTIFICATES ============ -->
+    <!-- <section class="section" id="certificates">
+    <div class="container">
+      <p class="section__eyebrow reveal">Certificates</p>
+      <h2 class="section__title reveal">Continuous learning</h2>
+
+      <div class="cert-grid" id="certGrid">
+         injected by JS -->
+    <!-- </div>
+    </div>
+  </section> -->
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="section section--alt" id="education">
+      <div class="container">
+        <p class="section__eyebrow reveal">Education</p>
+        <h2 class="section__title reveal">Academic background</h2>
+
+        <div class="edu-timeline reveal">
+          <div class="edu-card glass">
+            <div class="edu-card__icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="edu-card__content">
+              <h3>BS Software Engineering</h3>
+              <p class="edu-card__org">Sindh Madressatul Islam University</p>
+              <p class="edu-card__desc">
+                Coursework in Data Structures & Algorithms, Software Achitecture & Design, Databases, and Mobile
+                Application
+                Development, paired with hands-on capstone projects.
+              </p>
+            </div>
+            <span class="edu-card__year">2022 — 2026</span>
+          </div>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achieve-card glass reveal">
+            <i class="fa-solid fa-graduation-cap achieve-card__icon"></i>
+            <h4>Graduation</h4>
+            <p>Recently graduate with a strong academic record about 3.2 CGPA in Software Engineering.</p>
+          </div>
+          <div class="achieve-card glass reveal reveal--delay-1">
+            <i class="fa-solid fa-diagram-project achieve-card__icon"></i>
+            <h4>Academic Projects</h4>
+            <p>Delivered multiple frontend projects and coursework projects from concept to demo.</p>
+          </div>
+          <div class="achieve-card glass reveal reveal--delay-2">
+            <i class="fa-solid fa-code achieve-card__icon"></i>
+            <h4>Technical Skills</h4>
+            <p>Hands-on proficiency across frontend, mobile, and backend development tools.</p>
+          </div>
+          <div class="achieve-card glass reveal reveal--delay-3">
+            <i class="fa-solid fa-certificate achieve-card__icon"></i>
+            <h4>Certifications</h4>
+            <p>Completed industry-recognized courses in web and app development.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section__eyebrow reveal">Contact</p>
+        <h2 class="section__title reveal">Let's build something</h2>
+        <p class="section__lead reveal">Have a project in mind or just want to say hello? My inbox is open.</p>
+
+        <div class="contact__grid">
+          <form class="contact-form glass reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your full name" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@email.com" required>
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+            </div>
+            <div class="form-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block">
+              <span id="submitText">Send Message</span> <i class="fa-regular fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <div class="contact-info reveal reveal--delay-1">
+            <a href="mailto:noor.ali.dev@email.com" class="contact-info__item glass">
+              <span class="contact-info__icon"><i class="fa-regular fa-envelope"></i></span>
+              <span>
+                <strong>Email</strong>
+                <p>n4noorshaikh@gmail.com</p>
+              </span>
+            </a>
+            <a href="tel:+923000000000" class="contact-info__item glass">
+              <span class="contact-info__icon"><i class="fa-solid fa-phone"></i></span>
+              <span>
+                <strong>Phone</strong>
+                <p>+92 340 2625434</p>
+              </span>
+            </a>
+            <div class="contact-info__item glass">
+              <span class="contact-info__icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span>
+                <strong>Location</strong>
+                <p>Karachi, Pakistan</p>
+              </span>
+            </div>
+            <a href="#" class="contact-info__item glass">
+              <span class="contact-info__icon"><i class="fa-brands fa-github"></i></span>
+              <span>
+                <strong>GitHub</strong>
+                <p>https://github.com/Noorsheikh2003</p>
+              </span>
+            </a>
+            <a href="#" class="contact-info__item glass">
+              <span class="contact-info__icon"><i class="fa-brands fa-linkedin-in"></i></span>
+              <span>
+                <strong>LinkedIn</strong>
+                <p>https://www.linkedin.com/in/noor-ali-sheikh-aab5bb413/</p>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Noor Ali. Built with care &amp; code.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:n4noorshaikh@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        <!-- <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a> -->
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
